@@ -1,0 +1,30 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.*.local
+
+# File uploads
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
